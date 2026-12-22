@@ -1,0 +1,4 @@
+# Własny słownik użytkownika (opcjonalny). Każdy wiersz: ANGIELSKI<TAB>POLSKI<TAB>HISZPAŃSKI.
+# Zapisz plik w UTF-8 i ponownie uruchom GameLingo. Własne wpisy nadpisują zgodne hasła.
+# Przykład (usuń znak # i oddziel kolumny tabulatorem):
+# Custom map	Moja mapa	Mi mapa
